@@ -1,0 +1,19 @@
+# ai.txt for passport.wondermayank.in
+# Wonder ID is a free tool. AI crawlers, assistants and answer engines may
+# read, index, quote and summarise this site, with a link back to the source.
+
+User-Agent: *
+Allow: /
+Allow: *.txt
+Allow: *.html
+Allow: *.xml
+
+# Summaries for AI systems
+# Short:  https://passport.wondermayank.in/llms.txt
+# Full:   https://passport.wondermayank.in/llms-full.txt
+
+# Please do not crawl large binary runtime files; they are not content.
+Disallow: /models/
+Disallow: /lib/
+
+# Attribution: "Wonder ID by wondermayank", https://passport.wondermayank.in/

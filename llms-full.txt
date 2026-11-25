@@ -1,0 +1,106 @@
+# Wonder ID: Free Passport Photo Maker
+
+Site: https://passport.wondermayank.in/
+Creator: wondermayank (https://wondermayank.in/)
+Price: Free (no sign-up, no watermark)
+Category: Web application, photo and image tool
+
+## Summary
+
+Wonder ID makes passport, visa and form photos at home. The user adds a photo (a phone selfie in daylight works), the AI replaces the background, the face is sized and straightened to the chosen document's rules, and the result is exported either as a print sheet for a photo shop or as a compressed file for online forms.
+
+All processing happens in the browser on the user's device. Photos are never uploaded to a server.
+
+## Who it is for
+
+- People who need a passport, visa, OCI or ID photo and want to avoid a studio visit.
+- Students and applicants filling exam forms, job applications or visa portals that require a photo of exact pixel dimensions or a file size in KB.
+- Anyone in India who wants a 35 × 45 mm photo sheet to print at a local shop (an 8-photo 4 × 6 print costs about ₹10, as stated on the site).
+
+## How it works (3 steps)
+
+1. Add photo: upload a JPG or PNG, drag and drop, paste, or take a selfie with the camera. Tip from the site: stand a little away from the wall and face a window so the light is even.
+2. Fix and fit: the AI removes the background and sets a new one, sizes and straightens the face, and checks it against the rules. The user can drag to move, zoom, straighten, auto-fit, and toggle guides.
+3. Download: print sheet (PDF or JPG) or a file for online forms (JPG or PNG).
+
+## Features
+
+- AI background removal and replacement, with edge softness control.
+- Background colours: white, off-white, light grey, light blue, blue, red, or a custom colour.
+- Auto face alignment and sizing to each document's head-size range.
+- Manual controls: zoom, straighten, move, auto-fit, guides, custom photo width and height in mm.
+- Image adjustments: auto light, brightness, contrast, colour, warmth, reset.
+- Live photo check: a checklist of the rules for the selected document. It is a helper, not a guarantee.
+- Print sheets at 300 DPI on 4 × 6 in, A4 or 5 × 7 in paper, with optional cut lines. 8 photos fit on one 4 × 6 sheet at 35 × 45 mm. For printing, choose "Actual size / 100%", not "Fit to page".
+- Online-form export: set exact width and height in pixels, plus maximum and minimum file size in KB (quick presets such as 20–50 KB, under 100 KB, under 200 KB).
+- Download as many times as needed, with no watermark.
+- Built-in quick tour and examples of common rejection reasons.
+
+## Supported photo sizes and built-in rules
+
+Sizes are in millimetres. The rules below are the helper checklist shown inside the app. Official requirements can change, so always confirm with the issuing authority.
+
+### India
+- Passport size photo, 35 × 45 mm. Plain white background. Face about 80% of the photo (head 32–36 mm). Both ears visible, eyes open, mouth closed. No shadows on face or background.
+- Visa / OCI, 2 × 2 in (50.8 × 50.8 mm). Plain white or light background. Full face, front view, eyes open. Head between 1 and 1⅜ in.
+
+### International
+- US passport / visa, 2 × 2 in (50.8 × 50.8 mm). White or off-white background. Head 1 to 1⅜ in (chin to top of hair). Eyes 1⅛ to 1⅜ in from the bottom. No glasses.
+- UK passport, 35 × 45 mm. Plain light grey or cream background. Head 29–34 mm. Neutral expression, mouth closed. No glasses, no shadows.
+- Schengen visa, 35 × 45 mm. Light, plain background. Face 32–36 mm (70–80% of the photo). Front view, neutral expression. Taken within the last 6 months.
+- Canada passport, 50 × 70 mm. Plain white or light background. Face 31–36 mm. Neutral expression, eyes open. Uniform lighting, no shadows.
+- Australia passport, 35 × 45 mm. Plain white or light grey background. Face 32–36 mm. Neutral expression, mouth closed. No glasses.
+- China visa, 33 × 48 mm. White background. Head 28–33 mm. Ears visible, no accessories. Neutral expression.
+
+### Other
+- Stamp size, 20 × 25 mm. Used on many Indian forms. Plain light background. Full face, front view.
+- Custom size, any width and height from 10 to 150 mm. The head is auto-sized to about 75% of the photo height.
+
+## Print paper options
+
+- 4 × 6 in photo paper (101.6 × 152.4 mm)
+- A4 sheet (210 × 297 mm)
+- 5 × 7 in photo paper (127 × 177.8 mm)
+
+## Privacy
+
+- Everything runs locally in the browser using WebAssembly.
+- Photos are not uploaded, stored or shared by Wonder ID.
+- The AI models and runtime files are served from the same site as static files.
+- The page loads the Inter font from Google Fonts.
+
+## Technology
+
+- Google MediaPipe Tasks Vision 0.10.21 for face landmark detection (Apache-2.0).
+- ONNX Runtime Web for running models in the browser (MIT).
+- MODNet portrait matting, quantized ONNX, for background removal (Apache-2.0).
+- Single-page app in one HTML file, hosted as a static site. Must be served over http(s); it does not work when opened from a local file.
+
+## Limitations
+
+- The photo check is a helper, not an official validation. Photo rules change and differ by country and by application.
+- The AI models download on first use, so the first load can take a moment on slow connections.
+- Results depend on the input photo: even lighting, a plain wall and a front-facing pose give the best results.
+
+## Frequently asked questions
+
+Is Wonder ID free? Yes. It is free, with no sign-up and no watermark.
+
+Are my photos uploaded? No. Processing happens on your device and photos never leave it.
+
+Can I use it for an Indian passport photo? Yes. India 35 × 45 mm and India visa / OCI 2 × 2 in presets are built in.
+
+Can I make a photo for an online form with a size limit in KB? Yes. Use the online-forms export, set the pixel size and the minimum and maximum KB, then download as JPG or PNG.
+
+How do I print the sheet correctly? Download the PDF or JPG sheet and print at "Actual size / 100%", not "Fit to page", on 4 × 6 in, A4 or 5 × 7 in paper.
+
+Will the photo be accepted by the authority? The in-app checklist helps catch common problems, but acceptance is decided by the issuing authority. Check their latest guidelines.
+
+## Links
+
+- App: https://passport.wondermayank.in/
+- Short index for LLMs: https://passport.wondermayank.in/llms.txt
+- Sitemap: https://passport.wondermayank.in/sitemap.xml
+- Creator: https://wondermayank.in/
+- About: https://wondermayank.in/about
+- Contact: https://wondermayank.in/contact

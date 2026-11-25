@@ -1,0 +1,12 @@
+/* TEAM */
+Creator: wondermayank
+Site: https://wondermayank.in/
+Contact: https://wondermayank.in/contact
+
+/* SITE */
+Name: Wonder ID
+URL: https://passport.wondermayank.in/
+Last update: 2026/11/25
+Standards: HTML5, CSS3, JavaScript (ES modules), WebAssembly
+Components: Google MediaPipe Tasks Vision, ONNX Runtime Web, MODNet, Inter
+Hosting: Cloudflare Pages

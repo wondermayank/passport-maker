@@ -1,0 +1,37 @@
+# Wonder ID
+
+> Wonder ID is a free, browser-based passport, visa and form photo maker by wondermayank. It removes the background with AI, aligns and sizes the face to official rules, and produces print-ready sheets (4×6 in, A4, 5×7 in) or size-limited files for online forms. No sign-up, no watermark, and photos never leave the user's device.
+
+Wonder ID runs entirely on the user's device (MediaPipe face landmarks and MODNet background matting via WebAssembly). Photos are not uploaded to any server. The tool is a single-page web app at https://passport.wondermayank.in/. Photo rules change, so users should confirm requirements with the official guidelines of the issuing authority.
+
+## Main page
+
+- [Wonder ID: Free Passport Photo Maker](https://passport.wondermayank.in/): The whole app. Add a photo, fix and fit it, then download.
+
+## Reference
+
+- [Full details for LLMs](https://passport.wondermayank.in/llms-full.txt): Supported photo sizes and rules, features, workflow, privacy and limitations in one plain-text file.
+- [Sitemap](https://passport.wondermayank.in/sitemap.xml): Sitemap for crawlers.
+
+## Supported photo sizes
+
+- India passport photo: 35 × 45 mm
+- India visa / OCI: 2 × 2 in (51 × 51 mm)
+- US passport / visa: 2 × 2 in (51 × 51 mm)
+- UK passport: 35 × 45 mm
+- Schengen visa: 35 × 45 mm
+- Canada passport: 50 × 70 mm
+- Australia passport: 35 × 45 mm
+- China visa: 33 × 48 mm
+- Stamp size: 20 × 25 mm
+- Custom size: any width and height from 10 to 150 mm
+
+## Related sites
+
+- [wondermayank](https://wondermayank.in/): Free project tools and resources by the same creator.
+- [ThunderStudy](https://thunderstudy.indevs.in/): Exam-prep resources for Indian students.
+
+## Optional
+
+- [About](https://wondermayank.in/about)
+- [Contact](https://wondermayank.in/contact)
