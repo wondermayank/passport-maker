@@ -710,6 +710,36 @@ img,svg,video,canvas{max-width:100%}
 .mini-photo svg{display:block;width:100%;height:auto}
 @media(max-width:640px){.step-hero{padding:22px 20px}.sh-art{display:none}}
 
+
+/* ---------- add-photo section, print tools, form dropdown, refresh note ---------- */
+.start-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+.start-main .upload-card{max-width:none}
+.start-side .size-pick{margin-top:0}
+.start-side .rules{margin-top:16px}
+.hero-cta{gap:12px;margin:4px 0 0}
+.hero-cta .btn{min-width:180px}
+.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.tool-card{display:flex;flex-direction:column;gap:12px;padding:28px;color:inherit;text-decoration:none;transition:transform var(--dur-med) var(--ease-out),box-shadow var(--dur-med)}
+.tool-card:hover{transform:translateY(-4px)}
+.tool-card:focus-visible{outline:3px solid var(--primary-soft);outline-offset:3px}
+.tool-ic{display:inline-flex;color:var(--primary)}
+.tool-ic svg{width:34px;height:34px}
+.tool-card p{margin:0;color:var(--body-c);line-height:1.6}
+.tool-feats{display:grid;gap:10px;margin:6px 0 10px;padding:0;list-style:none}
+.tool-feats li{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink)}
+.tool-feats svg{width:18px;height:18px;color:var(--primary)}
+.tool-cta{align-self:flex-start;margin-top:auto;pointer-events:none}
+.tool-cta svg{width:18px;height:18px}
+.form-mode summary{justify-content:space-between;gap:12px;list-style:none;transition:color var(--dur-fast)}
+.form-mode summary::-webkit-details-marker{display:none}
+.form-mode summary:hover{color:var(--primary)}
+.form-mode summary::after{content:'';flex:none;width:22px;height:22px;background:var(--primary);transition:transform var(--dur-med) var(--ease-out);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat}
+.form-mode[open] summary::after{transform:rotate(180deg)}
+.keep-note{display:flex;align-items:flex-start;gap:10px;margin:0 0 16px;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--ink)}
+.keep-note svg{flex:none;width:18px;height:18px;margin-top:1px;color:var(--primary)}
+@media(max-width:900px){.start-grid,.tool-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.hero-cta .btn{flex:1;min-width:0}.tool-card{padding:22px}}
+
 /* ---------- guided tour (no third-party code) ---------- */
 .tour{position:fixed;inset:0;z-index:10000}
 .tour-block{position:absolute;inset:0}
@@ -987,7 +1017,7 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
 </div>
 <aside class="side min" id="sideNav" aria-label="Page sections"><div class="side-card">
 <div class="side-head"><span class="side-title">Wonder ID</span><button type="button" class="side-toggle" id="sideToggle" aria-expanded="false" aria-controls="sideNav" aria-label="Show sidebar icons"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 7 5 5-5 5M13 7l5 5-5 5"/></svg></button></div>
-<nav class="side-scroll" aria-label="Sections"><div class="side-group"><p class="side-label">Make your photo</p><a class="side-link" href="#step-upload" data-step="upload" aria-current="true"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5M4 20h16"/></svg></span><span class="side-text">Add photo</span></a><a class="side-link" href="#step-edit" data-step="edit"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span><span class="side-text">Fix &amp; fit</span></a><a class="side-link" href="#step-download" data-step="download"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg></span><span class="side-text">Download</span></a></div><div class="side-group"><p class="side-label">Learn</p><a class="side-link" href="#examples" data-scroll="examples"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"/><path d="m3.5 6 1.2 1.2L7 4.8M3.5 12l1.2 1.2L7 10.8M3.5 18l1.2 1.2L7 16.8"/></svg></span><span class="side-text">Examples</span></a><a class="side-link" href="#how" data-scroll="how"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span class="side-text">How it works</span></a><a class="side-link" href="#tour" data-action="tour"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span><span class="side-text">Take the tour</span></a></div></nav>
+<nav class="side-scroll" aria-label="Sections"><div class="side-group"><p class="side-label">Make your photo</p><a class="side-link" href="#step-upload" data-step="upload" aria-current="true"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5M4 20h16"/></svg></span><span class="side-text">Add photo</span></a><a class="side-link" href="#step-edit" data-step="edit"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span><span class="side-text">Fix &amp; fit</span></a><a class="side-link" href="#step-download" data-step="download"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg></span><span class="side-text">Download</span></a></div><div class="side-group"><p class="side-label">Learn</p><a class="side-link" href="#examples" data-scroll="examples"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"/><path d="m3.5 6 1.2 1.2L7 4.8M3.5 12l1.2 1.2L7 10.8M3.5 18l1.2 1.2L7 16.8"/></svg></span><span class="side-text">Examples</span></a><a class="side-link" href="#how" data-scroll="how"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span class="side-text">How it works</span></a><a class="side-link" href="#tools" data-scroll="tools"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v6H7z"/></svg></span><span class="side-text">Print tools</span></a><a class="side-link" href="#tour" data-action="tour"><span class="side-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span><span class="side-text">Take the tour</span></a></div></nav>
 <div class="side-foot"><a class="side-top" href="#top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 13 5-5 5 5M7 19l5-5 5 5"/></svg><span class="side-top-text">Back to top</span></a></div>
 </div></aside>
 <main id="top">
@@ -1007,7 +1037,28 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
         <h1>Passport photos,<br>made at <span class="accent">home.</span></h1>
         <p class="lead">Take a selfie against any wall. The AI swaps the background, sizes your face to the official rules and gives you a sheet ready for the print shop.</p>
 
-        <div id="dropzone" class="upload-card" tabindex="0" role="button" aria-label="Add a photo">
+        <div class="hero-actions hero-cta">
+          <button type="button" class="btn btn-primary btn-lg" id="btn-start"><span data-icon="arrow"></span>Start making</button>
+          <button type="button" class="btn btn-soft btn-lg" data-action="tour"><span data-icon="help"></span>Quick tour</button>
+        </div>
+        <div class="hero-facts">
+          <div><b>35 × 45 mm</b><span>India size built in</span></div>
+          <div><b>300 DPI</b><span>Print-shop quality</span></div>
+          <div><b>8 photos</b><span>On one 4 × 6 sheet</span></div>
+        </div>
+      </div>
+      <div class="home-art" data-ill="hero"></div>
+    </div>
+
+    <section class="block start-block" id="start">
+      <div class="block-head">
+        <span class="sec-kicker">Step 1</span>
+        <h2>Add your <span class="accent">photo</span></h2>
+        <p>Upload a photo or take a selfie. Everything happens on your device, nothing is uploaded.</p>
+      </div>
+      <div class="start-grid">
+        <div class="start-main">
+          <div id="dropzone" class="upload-card" tabindex="0" role="button" aria-label="Add a photo">
           <div class="uc-row">
             <button id="btn-choose" class="btn btn-primary btn-lg"><span data-icon="upload"></span>Upload photo</button>
             <button id="btn-camera" class="btn btn-secondary btn-lg"><span data-icon="camera"></span>Take selfie</button>
@@ -1016,17 +1067,20 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
           <input id="file-input" type="file" accept="image/*" hidden>
           <input id="file-capture" type="file" accept="image/*" capture="user" hidden>
         </div>
-        <p id="model-status" class="model-status"><span class="dot"></span><span class="txt">Warming up the AI on your device…</span></p>
-        <div class="size-pick" role="group" aria-label="Choose your photo size"><span class="sp-label">Pick a size</span><button type="button" class="size-pill is-on" data-preset="in-35x45" aria-pressed="true">India</button><button type="button" class="size-pill" data-preset="us-2x2" aria-pressed="false">US</button><button type="button" class="size-pill" data-preset="uk" aria-pressed="false">UK</button><button type="button" class="size-pill" data-preset="schengen" aria-pressed="false">Schengen</button><button type="button" class="size-pill" data-preset="canada" aria-pressed="false">Canada</button><button type="button" class="size-pill" data-preset="australia" aria-pressed="false">Australia</button><button type="button" class="size-pill" data-preset="custom" aria-pressed="false">Custom</button></div>
-        <div class="hero-facts">
-          <div><b>35 × 45 mm</b><span>India size built in</span></div>
-          <div><b>300 DPI</b><span>Print-shop quality</span></div>
-          <div><b>8 photos</b><span>On one 4 × 6 sheet</span></div>
+          <p id="model-status" class="model-status"><span class="dot"></span><span class="txt">Warming up the AI on your device…</span></p>
         </div>
-        <div class="hero-actions"><button type="button" class="btn btn-soft btn-sm" data-action="tour"><span data-icon="help"></span>Quick tour</button></div>
+        <div class="card pane start-side">
+          <p class="lbl"><span data-icon="ruler"></span>Pick your photo size</p>
+          <div class="size-pick" role="group" aria-label="Choose your photo size"><span class="sp-label">Pick a size</span><button type="button" class="size-pill is-on" data-preset="in-35x45" aria-pressed="true">India</button><button type="button" class="size-pill" data-preset="us-2x2" aria-pressed="false">US</button><button type="button" class="size-pill" data-preset="uk" aria-pressed="false">UK</button><button type="button" class="size-pill" data-preset="schengen" aria-pressed="false">Schengen</button><button type="button" class="size-pill" data-preset="canada" aria-pressed="false">Canada</button><button type="button" class="size-pill" data-preset="australia" aria-pressed="false">Australia</button><button type="button" class="size-pill" data-preset="custom" aria-pressed="false">Custom</button></div>
+          <p class="fineprint">Tap your country now. You can change the size any time on the next step.</p>
+          <ul class="rules">
+            <li>Face a window so the light is even</li>
+            <li>Look straight at the camera, mouth closed</li>
+            <li>Plain wall behind you, no glasses</li>
+          </ul>
+        </div>
       </div>
-      <div class="home-art" data-ill="hero"></div>
-    </div>
+    </section>
 
     <section class="block" id="examples">
       <div class="block-head">
@@ -1044,6 +1098,40 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
         <article class="card how-card"><span class="how-n">03</span><span class="how-ic" data-icon="printer"></span><h3>Print or upload</h3><p>8 photos on one 4×6 print for about ₹10, or a file for online forms.</p></article>
       </div>
     </section>
+
+    <section class="block" id="tools">
+      <div class="block-head">
+        <span class="sec-kicker">More from wondermayank</span>
+        <h2>Other <span class="accent">print</span> tools</h2>
+        <p>Free tools that open in a new tab, so your photo here stays safe.</p>
+      </div>
+      <div class="tool-grid">
+        <a class="card tool-card" href="https://project.wondermayank.in/tools/wonderprint/" target="_blank" rel="noopener noreferrer">
+          <span class="tool-ic"><span data-icon="printer"></span></span>
+          <h3>WonderPrint</h3>
+          <p>A small passport version with a print layout, plus everything you need to print around the house.</p>
+          <ul class="tool-feats">
+            <li><span data-icon="printer"></span>Passport photo print layout</li>
+            <li><span data-icon="grid"></span>Collage maker</li>
+            <li><span data-icon="card"></span>Card maker</li>
+            <li><span data-icon="calendar"></span>Calendar</li>
+            <li><span data-icon="tag"></span>Labels</li>
+          </ul>
+          <span class="btn btn-primary tool-cta">Open WonderPrint<span data-icon="external"></span></span>
+        </a>
+        <a class="card tool-card" href="https://project.wondermayank.in/tools/wonderprint/poster-splitter" target="_blank" rel="noopener noreferrer">
+          <span class="tool-ic"><span data-icon="split"></span></span>
+          <h3>Poster splitter</h3>
+          <p>Print any post or poster at any size. Enter the size you want and get an A4 PDF to print and join together.</p>
+          <ul class="tool-feats">
+            <li><span data-icon="ruler"></span>Set your own poster size</li>
+            <li><span data-icon="download"></span>A4 pages in one PDF</li>
+          </ul>
+          <span class="btn btn-secondary tool-cta">Open poster splitter<span data-icon="external"></span></span>
+        </a>
+      </div>
+    </section>
+
   </section>
 
   <!-- STUDIO -->
@@ -1053,6 +1141,7 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
         <span class="sec-kicker">Step 2 of 3</span>
         <h2>Fix &amp; <span class="accent">fit</span> your photo</h2>
         <p class="lead">Drag to move, zoom to resize and pick your size. The checklist updates live.</p>
+        <p class="keep-note"><span data-icon="info"></span>Do not refresh this page. Your photo is not saved, so refreshing deletes everything you made.</p>
         <div class="hero-actions"><button type="button" class="btn btn-soft btn-sm" data-action="tour"><span data-icon="help"></span>Quick tour</button><button type="button" class="btn btn-secondary btn-sm" data-go="upload"><span data-icon="back"></span>New photo</button></div>
       </div>
       <div class="sh-art" data-ill="mini" aria-hidden="true"></div>
@@ -1132,6 +1221,7 @@ input[type=range]{width:100%;height:28px;accent-color:var(--primary)}
         <span class="sec-kicker">Step 3 of 3</span>
         <h2>Your photos are <span class="accent">ready.</span></h2>
         <p class="lead">Pick how you'll use them. Download as many times as you like.</p>
+        <p class="keep-note"><span data-icon="info"></span>Do not refresh this page. Your photo is not saved, so refreshing deletes everything you made.</p>
         <div class="hero-actions"><button type="button" class="btn btn-soft btn-sm" data-action="tour"><span data-icon="help"></span>Quick tour</button><button type="button" class="btn btn-secondary btn-sm" data-go="edit"><span data-icon="back"></span>Back to edit</button></div>
       </div>
       <div class="sh-art" data-ill="mini" aria-hidden="true"></div>
@@ -1792,6 +1882,12 @@ const PATHS = {
   down: '<path d="M12 5v14M6 13l6 6 6-6"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  tag: '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/>',
+  card: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+  grid: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  split: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/>',
+  external: '<path d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
 };
 
@@ -1936,11 +2032,13 @@ const shown = (el) => el && el.getClientRects().length > 0;
 
 const STEPS = {
   upload: [
-    { el: '#dropzone', title: 'Start with a photo', intro: 'Upload a photo or take a selfie. Any phone photo taken in daylight works. <b>Nothing is uploaded</b>, everything happens on your device.' },
+    { el: '#btn-start', title: 'Start making', intro: 'Tap here to jump to the upload area. It takes about a minute.' },
+    { el: '#dropzone', title: 'Add your photo', intro: 'Upload a photo or take a selfie. Any phone photo taken in daylight works. <b>Nothing is uploaded</b>, everything happens on your device.' },
     { el: '#model-status', title: 'AI on your device', intro: 'The background remover and face finder load once, then work offline. Wait for <b>AI ready</b> for the best result.' },
     { el: '.size-pick', title: 'Pick your size', intro: 'Tap your country to set the photo size now. You can change it any time on the next step.' },
     { el: '#examples', title: 'Avoid common rejections', intro: 'Most rejected photos break one of these rules. Look straight, keep a neutral face, no glasses, no shadows.' },
     { el: '#how', title: 'Three easy steps', intro: 'Add a photo, let the AI fix it, then print a sheet or download a file for online forms.' },
+    { el: '#tools', title: 'Other print tools', intro: 'Collage, cards, calendar, labels and a poster splitter. They open in a new tab, so your photo here is not lost.' },
     { el: '.nav-contact', title: 'Need something else?', intro: 'Use <b>Request file</b> to ask for a new photo size, a new tool or a fix.' },
   ],
   edit: [
@@ -2143,6 +2241,12 @@ function go(step) {
   if (step === 'download') renderDownloads();
   document.dispatchEvent(new CustomEvent('wonder:step', { detail: step }));
 }
+// Refreshing or closing the page deletes the photo (nothing is saved), so the browser asks first.
+window.addEventListener('beforeunload', (e) => { if (!S.src) return; e.preventDefault(); e.returnValue = ''; });
+$('#btn-start').addEventListener('click', () => {
+  const t = $('#start'); t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  setTimeout(() => $('#dropzone').focus({ preventScroll: true }), 450);
+});
 document.addEventListener('wonder:goto', (e) => {
   const step = e.detail;
   if (step !== 'upload' && !S.src) { toast('Add a photo first, then you can open this step.'); return; }
